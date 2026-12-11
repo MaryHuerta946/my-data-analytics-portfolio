@@ -18,6 +18,7 @@ Coming Soon
 Coming Soon
 
 ## About Me
+![My Headshot](profphoto.png)
 
 I'm currently pursuing my education in Data Analytics through Merit America.
 
