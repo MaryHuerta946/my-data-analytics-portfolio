@@ -20,6 +20,10 @@ Coming Soon
 ## About Me
 ![My Headshot](profphoto.png)
 
+## Contact Me
+
+📧 Email: [maryhuerta946@gmail.com](mailto:maryhuerta946@gmail.com)
+
 I'm currently pursuing my education in Data Analytics through Merit America.
 
 My experience has helped me develop strong time management, organization, and problem-solving skills. I'm excited to continue learning, build my technical skills, and transition into a career in data analytics.
